@@ -53,14 +53,21 @@ nav ul li a:hover {
     max-width: 600px;
 }
 
-#home button {
-    background-color: #38bdf8;
-    color: #101827;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    font-size: 16px;
+.project-btn {
+  display: inline-block;
+  background-color: #38bdf8;
+  color: #101827;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.project-btn:hover {
+  background-color: white;
+  color: #101827;
 }
 
 #about {
